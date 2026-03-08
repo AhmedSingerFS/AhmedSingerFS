@@ -1,3 +1,7 @@
+
+![Ahmed Singer Banner](banner.png)
+
+
 # Hi I'm Ahmed Singer 👋
 
 ### 👨‍💻 Computer Science Student | Aspiring Software Engineer
