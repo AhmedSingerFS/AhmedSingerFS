@@ -1,5 +1,4 @@
 
-![Ahmed Singer Banner](banner.png.png)
 
 
 # Hi I'm Ahmed Singer 👋
